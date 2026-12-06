@@ -1,0 +1,217 @@
+[0.000000] (-) TimerEvent: {}
+[0.000275] (msee22_description) JobQueued: {'identifier': 'msee22_description', 'dependencies': OrderedDict()}
+[0.000488] (py_joint_pub) JobQueued: {'identifier': 'py_joint_pub', 'dependencies': OrderedDict()}
+[0.000717] (table_description) JobQueued: {'identifier': 'table_description', 'dependencies': OrderedDict()}
+[0.000882] (wall_description) JobQueued: {'identifier': 'wall_description', 'dependencies': OrderedDict()}
+[0.001017] (msee22_description) JobStarted: {'identifier': 'msee22_description'}
+[0.100890] (-) TimerEvent: {}
+[0.131870] (py_joint_pub) JobStarted: {'identifier': 'py_joint_pub'}
+[0.202220] (-) TimerEvent: {}
+[0.235560] (table_description) JobStarted: {'identifier': 'table_description'}
+[0.304112] (-) TimerEvent: {}
+[0.341088] (wall_description) JobStarted: {'identifier': 'wall_description'}
+[0.405411] (-) TimerEvent: {}
+[0.507309] (-) TimerEvent: {}
+[0.610338] (-) TimerEvent: {}
+[0.712309] (-) TimerEvent: {}
+[0.815339] (-) TimerEvent: {}
+[0.918448] (-) TimerEvent: {}
+[1.019916] (-) TimerEvent: {}
+[1.123068] (-) TimerEvent: {}
+[1.226113] (-) TimerEvent: {}
+[1.326652] (-) TimerEvent: {}
+[1.428887] (-) TimerEvent: {}
+[1.531468] (-) TimerEvent: {}
+[1.634500] (-) TimerEvent: {}
+[1.737031] (-) TimerEvent: {}
+[1.840068] (-) TimerEvent: {}
+[1.942741] (-) TimerEvent: {}
+[2.044543] (-) TimerEvent: {}
+[2.147665] (-) TimerEvent: {}
+[2.250326] (-) TimerEvent: {}
+[2.351477] (-) TimerEvent: {}
+[2.454316] (-) TimerEvent: {}
+[2.557264] (-) TimerEvent: {}
+[2.659358] (-) TimerEvent: {}
+[2.762434] (-) TimerEvent: {}
+[2.865490] (-) TimerEvent: {}
+[2.968537] (-) TimerEvent: {}
+[3.069278] (-) TimerEvent: {}
+[3.172572] (-) TimerEvent: {}
+[3.275613] (-) TimerEvent: {}
+[3.376011] (-) TimerEvent: {}
+[3.478984] (-) TimerEvent: {}
+[3.582024] (-) TimerEvent: {}
+[3.685107] (-) TimerEvent: {}
+[3.788151] (-) TimerEvent: {}
+[3.891173] (-) TimerEvent: {}
+[3.994221] (-) TimerEvent: {}
+[4.097258] (-) TimerEvent: {}
+[4.200296] (-) TimerEvent: {}
+[4.303370] (-) TimerEvent: {}
+[4.404076] (-) TimerEvent: {}
+[4.507125] (-) TimerEvent: {}
+[4.607503] (-) TimerEvent: {}
+[4.709912] (-) TimerEvent: {}
+[4.812967] (-) TimerEvent: {}
+[4.913448] (-) TimerEvent: {}
+[5.014743] (-) TimerEvent: {}
+[5.117864] (-) TimerEvent: {}
+[5.220892] (-) TimerEvent: {}
+[5.323962] (-) TimerEvent: {}
+[5.426020] (-) TimerEvent: {}
+[5.529073] (-) TimerEvent: {}
+[5.631972] (-) TimerEvent: {}
+[5.735017] (-) TimerEvent: {}
+[5.836156] (-) TimerEvent: {}
+[5.939182] (-) TimerEvent: {}
+[6.041291] (-) TimerEvent: {}
+[6.144337] (-) TimerEvent: {}
+[6.246676] (-) TimerEvent: {}
+[6.348790] (-) TimerEvent: {}
+[6.451471] (-) TimerEvent: {}
+[6.554511] (-) TimerEvent: {}
+[6.657458] (-) TimerEvent: {}
+[6.760561] (-) TimerEvent: {}
+[6.861007] (-) TimerEvent: {}
+[6.964003] (-) TimerEvent: {}
+[7.067100] (-) TimerEvent: {}
+[7.170189] (-) TimerEvent: {}
+[7.273309] (-) TimerEvent: {}
+[7.373936] (-) TimerEvent: {}
+[7.476989] (-) TimerEvent: {}
+[7.580019] (-) TimerEvent: {}
+[7.683068] (-) TimerEvent: {}
+[7.786138] (-) TimerEvent: {}
+[7.889285] (-) TimerEvent: {}
+[7.992339] (-) TimerEvent: {}
+[8.095440] (-) TimerEvent: {}
+[8.196585] (-) TimerEvent: {}
+[8.297095] (-) TimerEvent: {}
+[8.397547] (-) TimerEvent: {}
+[8.500631] (-) TimerEvent: {}
+[8.603694] (-) TimerEvent: {}
+[8.706668] (-) TimerEvent: {}
+[8.807428] (-) TimerEvent: {}
+[8.907859] (-) TimerEvent: {}
+[9.008347] (-) TimerEvent: {}
+[9.108799] (-) TimerEvent: {}
+[9.209333] (-) TimerEvent: {}
+[9.311365] (-) TimerEvent: {}
+[9.412321] (-) TimerEvent: {}
+[9.515394] (-) TimerEvent: {}
+[9.618437] (-) TimerEvent: {}
+[9.718901] (-) TimerEvent: {}
+[9.821520] (-) TimerEvent: {}
+[9.924957] (-) TimerEvent: {}
+[10.027110] (-) TimerEvent: {}
+[10.128945] (-) TimerEvent: {}
+[10.232081] (-) TimerEvent: {}
+[10.335092] (-) TimerEvent: {}
+[10.436292] (-) TimerEvent: {}
+[10.539249] (-) TimerEvent: {}
+[10.568909] (msee22_description) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description/build', '--no-deps', 'symlink_data'], 'cwd': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'justin', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/justin', 'OLDPWD': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'justin', 'NAME': 'TheVader', 'WSL_INTEROP': '/run/WSL/1684_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/Microsoft VS Code/bin:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/PuTTY/:/mnt/c/Program Files/usbipd-win/:/mnt/c/Program Files/dotnet/:/mnt/c/Users/justi/AppData/Local/Programs/Python/Python310/Scripts/:/mnt/c/Users/justi/AppData/Local/Programs/Python/Python310/:/mnt/c/Users/justi/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/justi/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/py_joint_pub:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_WS': '/home/justin/ece569-spring2026/Lab3/ws3', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/lib/python3.12/site-packages:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/py_joint_pub:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description:/mnt/c/Users/justi/Downloads/New folder/Lab-4/ws4/build/wall_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/lib/python3.12/site-packages:/mnt/c/Users/justi/Downloads/New folder/Lab-4/ws4/build/table_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/lib/python3.12/site-packages:/mnt/c/Users/justi/Downloads/New folder/Lab-4/ws4/build/py_joint_pub:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/py_joint_pub/lib/python3.12/site-packages:/mnt/c/Users/justi/Downloads/New folder/Lab-4/ws4/build/msee22_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'WSLENV': ''}), 'shell': False}
+[10.640212] (-) TimerEvent: {}
+[10.741220] (-) TimerEvent: {}
+[10.742756] (wall_description) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description/build', '--no-deps', 'symlink_data'], 'cwd': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'justin', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/justin', 'OLDPWD': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'justin', 'NAME': 'TheVader', 'WSL_INTEROP': '/run/WSL/1684_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/Microsoft VS Code/bin:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/PuTTY/:/mnt/c/Program Files/usbipd-win/:/mnt/c/Program Files/dotnet/:/mnt/c/Users/justi/AppData/Local/Programs/Python/Python310/Scripts/:/mnt/c/Users/justi/AppData/Local/Programs/Python/Python310/:/mnt/c/Users/justi/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/justi/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/py_joint_pub:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_WS': '/home/justin/ece569-spring2026/Lab3/ws3', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/lib/python3.12/site-packages:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/py_joint_pub:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description:/mnt/c/Users/justi/Downloads/New folder/Lab-4/ws4/build/wall_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/lib/python3.12/site-packages:/mnt/c/Users/justi/Downloads/New folder/Lab-4/ws4/build/table_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/lib/python3.12/site-packages:/mnt/c/Users/justi/Downloads/New folder/Lab-4/ws4/build/py_joint_pub:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/py_joint_pub/lib/python3.12/site-packages:/mnt/c/Users/justi/Downloads/New folder/Lab-4/ws4/build/msee22_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'WSLENV': ''}), 'shell': False}
+[10.820910] (py_joint_pub) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/py_joint_pub/build', '--no-deps', 'symlink_data'], 'cwd': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/py_joint_pub', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'justin', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/justin', 'OLDPWD': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'justin', 'NAME': 'TheVader', 'WSL_INTEROP': '/run/WSL/1684_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/Microsoft VS Code/bin:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/PuTTY/:/mnt/c/Program Files/usbipd-win/:/mnt/c/Program Files/dotnet/:/mnt/c/Users/justi/AppData/Local/Programs/Python/Python310/Scripts/:/mnt/c/Users/justi/AppData/Local/Programs/Python/Python310/:/mnt/c/Users/justi/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/justi/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/py_joint_pub:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_WS': '/home/justin/ece569-spring2026/Lab3/ws3', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/py_joint_pub', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/py_joint_pub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/py_joint_pub/lib/python3.12/site-packages:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/py_joint_pub:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description:/mnt/c/Users/justi/Downloads/New folder/Lab-4/ws4/build/wall_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/lib/python3.12/site-packages:/mnt/c/Users/justi/Downloads/New folder/Lab-4/ws4/build/table_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/lib/python3.12/site-packages:/mnt/c/Users/justi/Downloads/New folder/Lab-4/ws4/build/py_joint_pub:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/py_joint_pub/lib/python3.12/site-packages:/mnt/c/Users/justi/Downloads/New folder/Lab-4/ws4/build/msee22_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'WSLENV': ''}), 'shell': False}
+[10.841385] (-) TimerEvent: {}
+[10.944442] (-) TimerEvent: {}
+[10.971334] (table_description) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description/build', '--no-deps', 'symlink_data'], 'cwd': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'justin', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/justin', 'OLDPWD': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'justin', 'NAME': 'TheVader', 'WSL_INTEROP': '/run/WSL/1684_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/Microsoft VS Code/bin:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/PuTTY/:/mnt/c/Program Files/usbipd-win/:/mnt/c/Program Files/dotnet/:/mnt/c/Users/justi/AppData/Local/Programs/Python/Python310/Scripts/:/mnt/c/Users/justi/AppData/Local/Programs/Python/Python310/:/mnt/c/Users/justi/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/justi/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/py_joint_pub:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ROS_WS': '/home/justin/ece569-spring2026/Lab3/ws3', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/lib/python3.12/site-packages:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/py_joint_pub:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description:/mnt/c/Users/justi/Downloads/New folder/Lab-4/ws4/build/wall_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/lib/python3.12/site-packages:/mnt/c/Users/justi/Downloads/New folder/Lab-4/ws4/build/table_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/lib/python3.12/site-packages:/mnt/c/Users/justi/Downloads/New folder/Lab-4/ws4/build/py_joint_pub:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/py_joint_pub/lib/python3.12/site-packages:/mnt/c/Users/justi/Downloads/New folder/Lab-4/ws4/build/msee22_description:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'WSLENV': ''}), 'shell': False}
+[11.045559] (-) TimerEvent: {}
+[11.148636] (-) TimerEvent: {}
+[11.251714] (-) TimerEvent: {}
+[11.352193] (-) TimerEvent: {}
+[11.455268] (-) TimerEvent: {}
+[11.558258] (-) TimerEvent: {}
+[11.661550] (-) TimerEvent: {}
+[11.764786] (-) TimerEvent: {}
+[11.867854] (-) TimerEvent: {}
+[11.970968] (-) TimerEvent: {}
+[12.069196] (msee22_description) StdoutLine: {'line': b'running develop\n'}
+[12.071075] (-) TimerEvent: {}
+[12.171474] (-) TimerEvent: {}
+[12.202081] (wall_description) StdoutLine: {'line': b'running develop\n'}
+[12.222239] (py_joint_pub) StdoutLine: {'line': b'running develop\n'}
+[12.272892] (-) TimerEvent: {}
+[12.375988] (-) TimerEvent: {}
+[12.425460] (table_description) StdoutLine: {'line': b'running develop\n'}
+[12.477437] (-) TimerEvent: {}
+[12.578018] (-) TimerEvent: {}
+[12.609939] (msee22_description) StdoutLine: {'line': b'running egg_info\n'}
+[12.637115] (msee22_description) StdoutLine: {'line': b'writing msee22_description.egg-info/PKG-INFO\n'}
+[12.642945] (msee22_description) StdoutLine: {'line': b'writing dependency_links to msee22_description.egg-info/dependency_links.txt\n'}
+[12.646054] (msee22_description) StdoutLine: {'line': b'writing requirements to msee22_description.egg-info/requires.txt\n'}
+[12.648431] (msee22_description) StdoutLine: {'line': b'writing top-level names to msee22_description.egg-info/top_level.txt\n'}
+[12.678199] (-) TimerEvent: {}
+[12.761498] (wall_description) StdoutLine: {'line': b'running egg_info\n'}
+[12.769301] (msee22_description) StdoutLine: {'line': b"reading manifest file 'msee22_description.egg-info/SOURCES.txt'\n"}
+[12.778513] (-) TimerEvent: {}
+[12.786479] (py_joint_pub) StdoutLine: {'line': b'running egg_info\n'}
+[12.788536] (wall_description) StdoutLine: {'line': b'writing wall_description.egg-info/PKG-INFO\n'}
+[12.792693] (wall_description) StdoutLine: {'line': b'writing dependency_links to wall_description.egg-info/dependency_links.txt\n'}
+[12.796913] (wall_description) StdoutLine: {'line': b'writing requirements to wall_description.egg-info/requires.txt\n'}
+[12.799477] (wall_description) StdoutLine: {'line': b'writing top-level names to wall_description.egg-info/top_level.txt\n'}
+[12.816364] (py_joint_pub) StdoutLine: {'line': b'writing py_joint_pub.egg-info/PKG-INFO\n'}
+[12.820021] (py_joint_pub) StdoutLine: {'line': b'writing dependency_links to py_joint_pub.egg-info/dependency_links.txt\n'}
+[12.823182] (py_joint_pub) StdoutLine: {'line': b'writing entry points to py_joint_pub.egg-info/entry_points.txt\n'}
+[12.826139] (py_joint_pub) StdoutLine: {'line': b'writing requirements to py_joint_pub.egg-info/requires.txt\n'}
+[12.828522] (py_joint_pub) StdoutLine: {'line': b'writing top-level names to py_joint_pub.egg-info/top_level.txt\n'}
+[12.852506] (msee22_description) StdoutLine: {'line': b"writing manifest file 'msee22_description.egg-info/SOURCES.txt'\n"}
+[12.878654] (-) TimerEvent: {}
+[12.904657] (msee22_description) StdoutLine: {'line': b'running build_ext\n'}
+[12.905517] (msee22_description) StdoutLine: {'line': b'Creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/lib/python3.12/site-packages/msee22-description.egg-link (link to .)\n'}
+[12.918177] (wall_description) StdoutLine: {'line': b"reading manifest file 'wall_description.egg-info/SOURCES.txt'\n"}
+[12.924759] (msee22_description) StdoutLine: {'line': b'\n'}
+[12.925679] (msee22_description) StdoutLine: {'line': b'Installed /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description\n'}
+[12.927288] (py_joint_pub) StdoutLine: {'line': b"reading manifest file 'py_joint_pub.egg-info/SOURCES.txt'\n"}
+[12.928035] (msee22_description) StdoutLine: {'line': b'running symlink_data\n'}
+[12.978850] (-) TimerEvent: {}
+[12.988865] (table_description) StdoutLine: {'line': b'running egg_info\n'}
+[12.990755] (py_joint_pub) StdoutLine: {'line': b"writing manifest file 'py_joint_pub.egg-info/SOURCES.txt'\n"}
+[13.003249] (wall_description) StdoutLine: {'line': b"writing manifest file 'wall_description.egg-info/SOURCES.txt'\n"}
+[13.018015] (table_description) StdoutLine: {'line': b'writing table_description.egg-info/PKG-INFO\n'}
+[13.022217] (table_description) StdoutLine: {'line': b'writing dependency_links to table_description.egg-info/dependency_links.txt\n'}
+[13.026315] (table_description) StdoutLine: {'line': b'writing requirements to table_description.egg-info/requires.txt\n'}
+[13.028627] (table_description) StdoutLine: {'line': b'writing top-level names to table_description.egg-info/top_level.txt\n'}
+[13.037755] (py_joint_pub) StdoutLine: {'line': b'running build_ext\n'}
+[13.038631] (py_joint_pub) StdoutLine: {'line': b'Creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/py_joint_pub/lib/python3.12/site-packages/py-joint-pub.egg-link (link to .)\n'}
+[13.052867] (wall_description) StdoutLine: {'line': b'running build_ext\n'}
+[13.053684] (wall_description) StdoutLine: {'line': b'Creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/lib/python3.12/site-packages/wall-description.egg-link (link to .)\n'}
+[13.058801] (py_joint_pub) StdoutLine: {'line': b'Installing csv script to /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/py_joint_pub/lib/py_joint_pub\n'}
+[13.073375] (wall_description) StdoutLine: {'line': b'\n'}
+[13.074061] (wall_description) StdoutLine: {'line': b'Installed /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description\n'}
+[13.076699] (wall_description) StdoutLine: {'line': b'running symlink_data\n'}
+[13.078996] (-) TimerEvent: {}
+[13.079787] (py_joint_pub) StdoutLine: {'line': b'\n'}
+[13.080495] (py_joint_pub) StdoutLine: {'line': b'Installed /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/py_joint_pub\n'}
+[13.083302] (py_joint_pub) StdoutLine: {'line': b'running symlink_data\n'}
+[13.134752] (msee22_description) CommandEnded: {'returncode': 0}
+[13.160343] (table_description) StdoutLine: {'line': b"reading manifest file 'table_description.egg-info/SOURCES.txt'\n"}
+[13.175568] (py_joint_pub) StdoutLine: {'line': b'symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/py_joint_pub/resource/finn37_bonus.csv -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/py_joint_pub/share/py_joint_pub\n'}
+[13.179169] (-) TimerEvent: {}
+[13.241962] (table_description) StdoutLine: {'line': b"writing manifest file 'table_description.egg-info/SOURCES.txt'\n"}
+[13.280256] (-) TimerEvent: {}
+[13.292282] (table_description) StdoutLine: {'line': b'running build_ext\n'}
+[13.293277] (table_description) StdoutLine: {'line': b'Creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/lib/python3.12/site-packages/table-description.egg-link (link to .)\n'}
+[13.312075] (table_description) StdoutLine: {'line': b'\n'}
+[13.312814] (table_description) StdoutLine: {'line': b'Installed /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description\n'}
+[13.315053] (table_description) StdoutLine: {'line': b'running symlink_data\n'}
+[13.380357] (-) TimerEvent: {}
+[13.446945] (msee22_description) JobEnded: {'identifier': 'msee22_description', 'rc': 0}
+[13.452811] (py_joint_pub) CommandEnded: {'returncode': 0}
+[13.480514] (-) TimerEvent: {}
+[13.582850] (-) TimerEvent: {}
+[13.685916] (-) TimerEvent: {}
+[13.727601] (py_joint_pub) JobEnded: {'identifier': 'py_joint_pub', 'rc': 0}
+[13.732709] (wall_description) CommandEnded: {'returncode': 0}
+[13.786544] (-) TimerEvent: {}
+[13.888043] (-) TimerEvent: {}
+[13.991108] (-) TimerEvent: {}
+[14.019838] (wall_description) JobEnded: {'identifier': 'wall_description', 'rc': 0}
+[14.024759] (table_description) CommandEnded: {'returncode': 0}
+[14.092612] (-) TimerEvent: {}
+[14.193328] (-) TimerEvent: {}
+[14.296367] (-) TimerEvent: {}
+[14.311919] (table_description) JobEnded: {'identifier': 'table_description', 'rc': 0}
+[14.318803] (-) EventReactorShutdown: {}

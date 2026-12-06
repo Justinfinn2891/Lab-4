@@ -1,0 +1,31 @@
+[5.024s] Invoking command in '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description': PYTHONPATH=/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description/build --no-deps symlink_data
+[6.364s] running develop
+[6.667s] running egg_info
+[6.668s] creating table_description.egg-info
+[6.692s] writing table_description.egg-info/PKG-INFO
+[6.698s] writing dependency_links to table_description.egg-info/dependency_links.txt
+[6.703s] writing requirements to table_description.egg-info/requires.txt
+[6.706s] writing top-level names to table_description.egg-info/top_level.txt
+[6.709s] writing manifest file 'table_description.egg-info/SOURCES.txt'
+[6.832s] reading manifest file 'table_description.egg-info/SOURCES.txt'
+[6.897s] writing manifest file 'table_description.egg-info/SOURCES.txt'
+[6.951s] running build_ext
+[6.953s] Creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/lib/python3.12/site-packages/table-description.egg-link (link to .)
+[6.972s] 
+[6.973s] Installed /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description
+[6.976s] running symlink_data
+[6.983s] creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/share/ament_index
+[6.986s] creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/share/ament_index/resource_index
+[6.988s] creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/share/ament_index/resource_index/packages
+[7.003s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description/resource/table_description -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/share/ament_index/resource_index/packages
+[7.018s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description/package.xml -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/share/table_description
+[7.025s] creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/share/table_description/launch
+[7.037s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description/launch/view_table.launch.py -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/share/table_description/launch
+[7.044s] creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/share/table_description/rviz
+[7.056s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description/rviz/table.rviz -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/share/table_description/rviz
+[7.064s] creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/share/table_description/urdf
+[7.077s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description/urdf/inertials.xacro -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/share/table_description/urdf
+[7.091s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description/urdf/materials.xacro -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/share/table_description/urdf
+[7.106s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description/urdf/table.urdf.xacro -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/share/table_description/urdf
+[7.120s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description/urdf/table_macro.xacro -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/share/table_description/urdf
+[7.490s] Invoked command in '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description' returned '0': PYTHONPATH=/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/table_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/table_description/build --no-deps symlink_data

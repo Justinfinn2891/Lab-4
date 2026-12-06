@@ -1,0 +1,39 @@
+[0.000000] (-) TimerEvent: {}
+[0.000302] (msee22_description) JobQueued: {'identifier': 'msee22_description', 'dependencies': OrderedDict()}
+[0.000442] (py_joint_pub) JobQueued: {'identifier': 'py_joint_pub', 'dependencies': OrderedDict()}
+[0.000589] (table_description) JobQueued: {'identifier': 'table_description', 'dependencies': OrderedDict()}
+[0.000748] (wall_description) JobQueued: {'identifier': 'wall_description', 'dependencies': OrderedDict()}
+[0.000878] (msee22_description) JobStarted: {'identifier': 'msee22_description'}
+[0.101049] (-) TimerEvent: {}
+[0.134962] (py_joint_pub) JobStarted: {'identifier': 'py_joint_pub'}
+[0.201962] (-) TimerEvent: {}
+[0.242746] (table_description) JobStarted: {'identifier': 'table_description'}
+[0.303631] (-) TimerEvent: {}
+[0.350316] (wall_description) JobStarted: {'identifier': 'wall_description'}
+[0.404514] (-) TimerEvent: {}
+[0.506084] (-) TimerEvent: {}
+[0.609148] (-) TimerEvent: {}
+[0.710205] (-) TimerEvent: {}
+[0.813281] (-) TimerEvent: {}
+[0.915163] (-) TimerEvent: {}
+[1.016668] (-) TimerEvent: {}
+[1.117542] (-) TimerEvent: {}
+[1.220723] (-) TimerEvent: {}
+[1.323766] (-) TimerEvent: {}
+[1.425883] (-) TimerEvent: {}
+[1.526867] (-) TimerEvent: {}
+[1.629940] (-) TimerEvent: {}
+[1.733009] (-) TimerEvent: {}
+[1.836057] (-) TimerEvent: {}
+[1.939119] (-) TimerEvent: {}
+[2.042164] (-) TimerEvent: {}
+[2.145299] (-) TimerEvent: {}
+[2.246353] (-) TimerEvent: {}
+[2.348795] (-) TimerEvent: {}
+[2.451403] (-) TimerEvent: {}
+[2.554424] (-) TimerEvent: {}
+[2.657504] (-) TimerEvent: {}
+[2.758121] (-) TimerEvent: {}
+[2.861172] (-) TimerEvent: {}
+[2.964232] (-) TimerEvent: {}
+[3.064678] (-) TimerEvent: {}

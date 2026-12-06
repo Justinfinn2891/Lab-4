@@ -1,0 +1,31 @@
+[5.208s] Invoking command in '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description': PYTHONPATH=/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description/build --no-deps symlink_data
+[6.578s] running develop
+[7.009s] running egg_info
+[7.010s] creating wall_description.egg-info
+[7.037s] writing wall_description.egg-info/PKG-INFO
+[7.042s] writing dependency_links to wall_description.egg-info/dependency_links.txt
+[7.047s] writing requirements to wall_description.egg-info/requires.txt
+[7.049s] writing top-level names to wall_description.egg-info/top_level.txt
+[7.053s] writing manifest file 'wall_description.egg-info/SOURCES.txt'
+[7.175s] reading manifest file 'wall_description.egg-info/SOURCES.txt'
+[7.231s] writing manifest file 'wall_description.egg-info/SOURCES.txt'
+[7.279s] running build_ext
+[7.281s] Creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/lib/python3.12/site-packages/wall-description.egg-link (link to .)
+[7.299s] 
+[7.299s] Installed /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description
+[7.302s] running symlink_data
+[7.307s] creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/share/ament_index
+[7.309s] creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/share/ament_index/resource_index
+[7.311s] creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/share/ament_index/resource_index/packages
+[7.324s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description/resource/wall_description -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/share/ament_index/resource_index/packages
+[7.337s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description/package.xml -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/share/wall_description
+[7.344s] creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/share/wall_description/launch
+[7.355s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description/launch/view_wall.launch.py -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/share/wall_description/launch
+[7.363s] creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/share/wall_description/rviz
+[7.375s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description/rviz/wall.rviz -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/share/wall_description/rviz
+[7.382s] creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/share/wall_description/urdf
+[7.403s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description/urdf/inertials.xacro -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/share/wall_description/urdf
+[7.414s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description/urdf/materials.xacro -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/share/wall_description/urdf
+[7.448s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description/urdf/wall.urdf.xacro -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/share/wall_description/urdf
+[7.463s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description/urdf/wall_macro.xacro -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/share/wall_description/urdf
+[7.711s] Invoked command in '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description' returned '0': PYTHONPATH=/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/wall_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/wall_description/build --no-deps symlink_data

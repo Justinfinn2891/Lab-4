@@ -1,0 +1,15 @@
+[10.540s] Invoking command in '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description': PYTHONPATH=/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description/build --no-deps symlink_data
+[11.989s] running develop
+[12.548s] running egg_info
+[12.573s] writing msee22_description.egg-info/PKG-INFO
+[12.578s] writing dependency_links to msee22_description.egg-info/dependency_links.txt
+[12.582s] writing requirements to msee22_description.egg-info/requires.txt
+[12.584s] writing top-level names to msee22_description.egg-info/top_level.txt
+[12.710s] reading manifest file 'msee22_description.egg-info/SOURCES.txt'
+[12.794s] writing manifest file 'msee22_description.egg-info/SOURCES.txt'
+[12.844s] running build_ext
+[12.845s] Creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/lib/python3.12/site-packages/msee22-description.egg-link (link to .)
+[12.865s] 
+[12.866s] Installed /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description
+[12.869s] running symlink_data
+[13.517s] Invoked command in '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description' returned '0': PYTHONPATH=/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description/build --no-deps symlink_data

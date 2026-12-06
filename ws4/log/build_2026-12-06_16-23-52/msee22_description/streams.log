@@ -1,0 +1,31 @@
+[4.972s] Invoking command in '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description': PYTHONPATH=/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description/build --no-deps symlink_data
+[6.328s] running develop
+[6.649s] running egg_info
+[6.650s] creating msee22_description.egg-info
+[6.670s] writing msee22_description.egg-info/PKG-INFO
+[6.676s] writing dependency_links to msee22_description.egg-info/dependency_links.txt
+[6.681s] writing requirements to msee22_description.egg-info/requires.txt
+[6.683s] writing top-level names to msee22_description.egg-info/top_level.txt
+[6.687s] writing manifest file 'msee22_description.egg-info/SOURCES.txt'
+[6.809s] reading manifest file 'msee22_description.egg-info/SOURCES.txt'
+[6.870s] writing manifest file 'msee22_description.egg-info/SOURCES.txt'
+[6.915s] running build_ext
+[6.916s] Creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/lib/python3.12/site-packages/msee22-description.egg-link (link to .)
+[6.938s] 
+[6.938s] Installed /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description
+[6.941s] running symlink_data
+[6.945s] creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/share/ament_index
+[6.947s] creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/share/ament_index/resource_index
+[6.950s] creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/share/ament_index/resource_index/packages
+[6.965s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description/resource/msee22_description -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/share/ament_index/resource_index/packages
+[6.980s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description/package.xml -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/share/msee22_description
+[6.987s] creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/share/msee22_description/launch
+[6.999s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description/launch/move_robot.launch.py -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/share/msee22_description/launch
+[7.016s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description/launch/view_room.launch.py -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/share/msee22_description/launch
+[7.024s] creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/share/msee22_description/rviz
+[7.038s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description/rviz/msee22.rviz -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/share/msee22_description/rviz
+[7.046s] creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/share/msee22_description/urdf
+[7.059s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description/urdf/inertials.xacro -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/share/msee22_description/urdf
+[7.073s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description/urdf/materials.xacro -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/share/msee22_description/urdf
+[7.089s] symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description/urdf/msee22.urdf.xacro -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/share/msee22_description/urdf
+[7.116s] Invoked command in '/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description' returned '0': PYTHONPATH=/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/msee22_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/msee22_description/build --no-deps symlink_data

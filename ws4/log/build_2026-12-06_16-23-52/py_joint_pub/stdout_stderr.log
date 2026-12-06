@@ -1,0 +1,24 @@
+running develop
+running egg_info
+creating py_joint_pub.egg-info
+writing py_joint_pub.egg-info/PKG-INFO
+writing dependency_links to py_joint_pub.egg-info/dependency_links.txt
+writing entry points to py_joint_pub.egg-info/entry_points.txt
+writing requirements to py_joint_pub.egg-info/requires.txt
+writing top-level names to py_joint_pub.egg-info/top_level.txt
+writing manifest file 'py_joint_pub.egg-info/SOURCES.txt'
+reading manifest file 'py_joint_pub.egg-info/SOURCES.txt'
+writing manifest file 'py_joint_pub.egg-info/SOURCES.txt'
+running build_ext
+Creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/py_joint_pub/lib/python3.12/site-packages/py-joint-pub.egg-link (link to .)
+Installing csv script to /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/py_joint_pub/lib/py_joint_pub
+
+Installed /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/py_joint_pub
+running symlink_data
+creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/py_joint_pub/share/ament_index
+creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/py_joint_pub/share/ament_index/resource_index
+creating /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/py_joint_pub/share/ament_index/resource_index/packages
+symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/py_joint_pub/resource/py_joint_pub -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/py_joint_pub/share/ament_index/resource_index/packages
+symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/py_joint_pub/package.xml -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/py_joint_pub/share/py_joint_pub
+symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/py_joint_pub/resource/example_lissajous.csv -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/py_joint_pub/share/py_joint_pub
+symbolically linking /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/build/py_joint_pub/resource/finn37.csv -> /mnt/c/Users/justi/Downloads/New_folder/Lab-4/ws4/install/py_joint_pub/share/py_joint_pub
